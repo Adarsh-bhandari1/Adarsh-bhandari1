@@ -118,8 +118,6 @@ const adarsh = {
 
 <img src="https://streak-stats.demolab.com?user=Adarsh-bhandari1&theme=tokyonight&hide_border=true&background=0f172a&ring=7dd3c0&fire=7dd3c0&currStreakLabel=7dd3c0" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adarsh-bhandari1&bg_color=0f172a&color=7dd3c0&line=7dd3c0&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%"/>
-
 </div>
 
 ---
